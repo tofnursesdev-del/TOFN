@@ -1,0 +1,56 @@
+/* TOFN — shared component styles (utilities come from Tailwind CDN) */
+:root {
+  --primary: #7AD9B0; --secondary: #8A5C9E; --deep: #123C32; --cream: #F4EBDD; --paper: #FCFBF7;
+  --deep-05: rgba(18, 60, 50, .05); --deep-15: rgba(18, 60, 50, .15); --deep-70: rgba(18, 60, 50, .7);
+  --font-serif: "Playfair Display", serif;
+  --ease: cubic-bezier(.2, .7, .2, 1);
+}
+
+/* Typography helpers */
+.eyebrow { font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--deep); }
+.h2 { font-family: var(--font-serif); font-size: 1.875rem; line-height: 2.25rem; font-weight: 500; color: var(--deep); }
+@media (min-width: 768px) { .h2 { font-size: 2.25rem; line-height: 2.5rem; } }
+
+/* Buttons */
+.btn, .btn-primary, .btn-ghost, .btn-dark {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+  border-radius: 9999px; padding: .75rem 1.5rem; font-size: .875rem; font-weight: 600;
+  transition: all .3s ease;
+}
+.btn:hover, .btn-primary:hover, .btn-ghost:hover, .btn-dark:hover { transform: translateY(-2px); box-shadow: 0 10px 20px rgba(0, 0, 0, .12); }
+.btn:active, .btn-primary:active, .btn-ghost:active, .btn-dark:active { transform: translateY(0); }
+.btn:focus-visible, .btn-primary:focus-visible, .btn-ghost:focus-visible, .btn-dark:focus-visible { outline: 2px solid var(--deep); outline-offset: 2px; }
+.btn-primary { background: var(--primary); color: var(--deep); }
+.btn-primary:hover { background: var(--deep); color: #fff; }
+.btn-ghost { background: #fff; color: var(--deep); border: 1px solid var(--deep-15); }
+.btn-ghost:hover { border-color: var(--deep); }
+.btn-dark { background: var(--deep); color: #fff; }
+.btn-dark:hover { background: var(--secondary); }
+
+/* Cards */
+.card {
+  border-radius: 1rem; border: 1px solid var(--deep-05); background: #fff; padding: 1.5rem;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .05); transition: transform .3s ease, box-shadow .3s ease;
+}
+.card:hover { transform: translateY(-4px); box-shadow: 0 20px 30px -10px rgba(18, 60, 50, .18); }
+.icon-box { display: grid; place-items: center; width: 2.5rem; height: 2.5rem; margin-bottom: 1rem; border-radius: .75rem; }
+
+/* Navigation */
+.nav-link { position: relative; font-size: .875rem; font-weight: 500; color: var(--deep-70); transition: color .2s; }
+.nav-link::after { content: ""; position: absolute; left: 0; bottom: -4px; height: 2px; width: 0; background: var(--primary); transition: width .3s ease; }
+.nav-link:hover, .nav-link[aria-current="page"] { color: var(--deep); }
+.nav-link:hover::after, .nav-link[aria-current="page"]::after { width: 100%; }
+.foot-link { font-size: .875rem; color: var(--deep-70); display: inline-block; transition: color .2s, transform .2s; }
+.foot-link:hover { color: var(--deep); transform: translateX(4px); }
+
+/* Scroll-reveal entry animation (driven by js/main.js) */
+[data-reveal] { opacity: 0; transform: translateY(24px); transition: opacity .8s var(--ease), transform .8s var(--ease); transition-delay: var(--d, 0ms); }
+[data-reveal].is-in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal] { opacity: 1; transform: none; transition: none; }
+  .btn, .card, .nav-link::after, .foot-link { transition: none; }
+}
+
+/* Prevent accidental horizontal scroll on small screens */
+html, body { overflow-x: hidden; }
+img { max-width: 100%; height: auto; }

@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TOFN | Empowering the Next Generation of Nurses in Nigeria</title>
+<meta name="description" content="The Timileyin Olaniyan Foundation for Nurses (TOFN) supports nursing students and early-career nurses in Nigeria.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="tailwind-config.js"></script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-paper font-sans text-deep/80 antialiased">
+
+<!-- ICON SPRITE (Heroicons-style outlines) -->
+<svg class="hidden" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M4.5 12.75l6 6 9-13.5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4.5 12h15m0 0l-6.75-6.75M19.5 12l-6.75 6.75"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4.5v15m0 0l6.75-6.75M12 19.5l-6.75-6.75"/></symbol>
+    <symbol id="i-cash" viewBox="0 0 24 24"><path d="M2.25 8.25h19.5v9H2.25zM12 15a2.25 2.25 0 100-4.5 2.25 2.25 0 000 4.5z"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M12 18v3m-3 0h6M9 15c-2-1.3-3-3-3-5a6 6 0 1112 0c0 2-1 3.7-3 5H9z"/></symbol>
+    <symbol id="i-beaker" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 001.8 3h10.4a2 2 0 001.8-3l-5-9V3"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="M12 4L2 9l10 5 10-5-10-5zM6 11.5V16c0 1 3 3 6 3s6-2 6-3v-4.5"/></symbol>
+    <symbol id="i-smile" viewBox="0 0 24 24"><path d="M12 21a9 9 0 100-18 9 9 0 000 18zM8.5 14.5c1 1.2 2.2 1.8 3.5 1.8s2.5-.6 3.5-1.8M9 9.5h.01M15 9.5h.01"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.5 6.6 19.5l1.2-6L3.3 9.3l6.1-.7L12 3z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M17 20v-1a4 4 0 00-4-4H7a4 4 0 00-4 4v1M10 11a3.5 3.5 0 100-7 3.5 3.5 0 000 7zM21 20v-1a4 4 0 00-3-3.9M16 4.2a3.5 3.5 0 010 6.6"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><path d="M12 21a9 9 0 100-18 9 9 0 000 18zM12 16a4 4 0 100-8 4 4 0 000 8z"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12zM12 15a3 3 0 100-6 3 3 0 000 6z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 7l9 6 9-6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h2l2 5-2 1.5a11 11 0 005.5 5.5L14 13l5 2v2a2 2 0 01-2 2A14 14 0 013 5z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 10-14 0c0 5 7 11 7 11zM12 12a2.5 2.5 0 100-5 2.5 2.5 0 000 5z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  </defs>
+</svg>
+
+<!-- HEADER -->
+<header class="sticky top-0 z-50 border-b border-deep/5 bg-paper/85 backdrop-blur">
+  <div class="mx-auto flex h-20 max-w-6xl items-center justify-between px-5">
+    <a href="index.html" class="transition hover:opacity-80" aria-label="TOFN home">
+      <!-- LOGO INJECTED HERE -->
+       <img src="images/logo.png" alt="TOFN Logo" class="h-10 w-auto">
+    </a>
+    <nav class="hidden items-center gap-8 lg:flex" aria-label="Primary">
+      <a href="index.html" class="nav-link" aria-current="page">Home</a>
+      <a href="about.html" class="nav-link">About Us</a>
+      <a href="what-we-do.html" class="nav-link">What We Do</a>
+      <a href="get-involved.html" class="nav-link">Get Involved</a>
+      <a href="contact.html" class="nav-link">Contact Us</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="support.html" class="btn-primary hidden !py-2.5 sm:inline-flex">
+        <svg class="h-4 w-4 fill-none stroke-current" stroke-width="1.8"><use href="#i-cash"/></svg> Support Us
+      </a>
+      <button id="menu-btn" class="grid h-10 w-10 place-items-center rounded-full transition hover:bg-cream lg:hidden" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav">
+        <svg class="h-6 w-6 fill-none stroke-deep" stroke-width="1.8" stroke-linecap="round"><use id="menu-icon" href="#i-menu"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="hidden border-t border-deep/5 bg-paper px-5 pb-5 lg:hidden" aria-label="Mobile">
+    <ul class="flex flex-col gap-1 pt-3 text-sm font-medium">
+      <li><a href="index.html" class="block rounded-lg bg-cream px-3 py-3 text-deep">Home</a></li>
+      <li><a href="about.html" class="block rounded-lg px-3 py-3 transition hover:bg-cream">About Us</a></li>
+      <li><a href="what-we-do.html" class="block rounded-lg px-3 py-3 transition hover:bg-cream">What We Do</a></li>
+      <li><a href="get-involved.html" class="block rounded-lg px-3 py-3 transition hover:bg-cream">Get Involved</a></li>
+      <li><a href="contact.html" class="block rounded-lg px-3 py-3 transition hover:bg-cream">Contact Us</a></li>
+      <li><a href="support.html" class="btn-primary mt-2 w-full">Support Us</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="relative overflow-hidden">
+  <div class="pointer-events-none absolute -right-32 top-10 h-96 w-96 rounded-full bg-primary/25 blur-3xl"></div>
+  <div class="pointer-events-none absolute -left-32 top-48 h-80 w-80 rounded-full bg-secondary/10 blur-3xl"></div>
+  <div class="relative mx-auto grid max-w-6xl items-center gap-12 px-5 py-14 lg:grid-cols-2 lg:py-20">
+    <div>
+      <p data-reveal class="mb-5 inline-flex items-center gap-2 rounded-full bg-cream px-3 py-1.5 text-[10px] font-semibold uppercase tracking-wider text-deep">
+        <span class="h-1.5 w-1.5 rounded-full bg-primary ring-2 ring-deep"></span> Non-profit organization • Nigeria
+      </p>
+      <h1 data-reveal style="--d:100ms" class="font-serif text-4xl font-medium leading-[1.1] text-deep sm:text-5xl lg:text-[3.4rem]">Empowering the Next Generation of Nurses in Nigeria</h1>
+      <p data-reveal style="--d:200ms" class="mt-6 max-w-md leading-relaxed">We are committed to equipping nursing students and early-career nurses with the resources, skills, confidence, and opportunities they need to thrive and contribute to a stronger healthcare system.</p>
+      <div data-reveal style="--d:300ms" class="mt-8 flex flex-col gap-3 min-[420px]:flex-row">
+        <a href="support.html" class="btn-primary">Support Our Mission <svg class="h-4 w-4 fill-none stroke-current" stroke-width="1.8"><use href="#i-cash"/></svg></a>
+        <a href="about.html" class="btn-ghost">Learn More <svg class="h-4 w-4 fill-none stroke-current" stroke-width="1.8"><use href="#i-down"/></svg></a>
+      </div>
+    </div>
+    <div data-reveal style="--d:200ms" class="relative">
+      <div class="absolute -bottom-3 -right-3 h-full w-full rounded-3xl bg-cream"></div>
+      <div class="group relative aspect-[5/4] overflow-hidden rounded-3xl bg-gradient-to-br from-deep/70 to-primary/60 shadow-xl">
+        <!-- HERO IMAGE: two nurses in conversation (replace with <img class="h-full w-full object-cover transition duration-700 group-hover:scale-105" ...>) -->
+         <img src="images/header_image.png" class="h-full w-full object-cover transition duration-700 group-hover:scale-105" alt="Two nurses in conversation" />
+        <div class="absolute inset-x-3 bottom-3 flex items-center gap-3 rounded-xl bg-paper/95 p-3 shadow-lg backdrop-blur sm:inset-x-4 sm:bottom-4">
+          <span class="grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-primary/40"><svg class="h-5 w-5 fill-none stroke-deep" stroke-width="1.6"><use href="#i-users"/></svg></span>
+          <p class="text-xs"><span class="block text-[10px] font-bold uppercase tracking-wider text-deep">Clinical Mentorship</span>Cultivating confidence through professional guidance</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE BAND -->
+<section class="bg-cream py-8 text-center">
+  <p data-reveal class="mx-auto max-w-3xl px-5 font-serif text-lg italic text-deep md:text-xl"><span class="mr-2 not-italic text-primary">&ldquo;</span>A stronger future for nursing starts with empowered nurses.&rdquo;</p>
+</section>
+
+<!-- ABOUT -->
+<section class="py-16 lg:py-24">
+  <div class="mx-auto max-w-6xl px-5">
+    <div data-reveal class="group relative min-h-[320px] overflow-hidden rounded-2xl bg-gradient-to-br from-deep/80 to-secondary/50 shadow-xl sm:min-h-[380px] sm:rounded-3xl lg:aspect-[21/9] lg:min-h-0">
+      <!-- ABOUT BANNER IMAGE: group of nursing students studying together -->
+       <img src="images/collab.png" class="h-full w-full object-cover transition duration-700 group-hover:scale-105" alt="Group of nursing students studying together" />
+      <div class="absolute inset-0 bg-gradient-to-t from-deep/80 via-transparent"></div>
+      <div class="absolute inset-x-0 bottom-0 p-5 text-white sm:p-8 lg:p-10">
+        <p class="text-[11px] font-semibold uppercase tracking-widest text-primary">Collaborative Learning</p>
+        <p class="mt-2 max-w-xl font-serif text-lg leading-snug sm:text-2xl lg:text-3xl">Equipping aspiring nurses with peer support, clinical insights, and essential learning tools.</p>
+      </div>
+    </div>
+    <div class="mt-14 grid gap-10 lg:grid-cols-2">
+      <div data-reveal>
+        <p class="eyebrow">About TOFN</p>
+        <h2 class="h2 mt-3">Dedicated to Supporting the Next Generation of Nurses</h2>
+        <p class="mt-5 max-w-lg text-sm leading-relaxed">The Timileyin Olaniyan Foundation for Nurses (TOFN) is dedicated to supporting the next generation of nurses in Nigeria. We seek to bridge gaps in funding, education, skills development, research, professional confidence, and access to opportunities that can shape a nurse's academic and professional journey.</p>
+        <a href="about.html" class="btn-dark mt-7 w-full sm:w-auto">Learn About TOFN <svg class="h-4 w-4 fill-none stroke-current" stroke-width="1.8"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="space-y-4">
+        <article data-reveal style="--d:100ms" class="card !bg-cream">
+          <h3 class="flex items-center gap-3 font-serif text-lg text-deep"><span class="grid h-8 w-8 place-items-center rounded-lg bg-deep"><svg class="h-4 w-4 fill-none stroke-primary" stroke-width="1.8"><use href="#i-target"/></svg></span>Our Mission</h3>
+          <p class="mt-3 text-xs leading-relaxed">TOFN supports nurses through structured career development, financial assistance, education, training, research opportunities, and professional development helping them build confidence, skills, and career readiness.</p>
+        </article>
+        <article data-reveal style="--d:200ms" class="card">
+          <h3 class="flex items-center gap-3 font-serif text-lg text-deep"><span class="grid h-8 w-8 place-items-center rounded-lg bg-secondary/15"><svg class="h-4 w-4 fill-none stroke-secondary" stroke-width="1.8"><use href="#i-eye"/></svg></span>Our Vision</h3>
+          <p class="mt-3 text-xs leading-relaxed">To build a Nigeria where nurses are well-supported and empowered to drive high-quality healthcare, research, and innovation.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CHALLENGES -->
+<section class="bg-cream/60 py-16 lg:py-24">
+  <div class="mx-auto max-w-6xl px-5">
+    <div data-reveal class="text-center"><p class="eyebrow">Key Challenges</p><h2 class="h2 mt-3">Bridging the Gaps in Nursing</h2></div>
+    <div class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <article data-reveal class="card"><span class="icon-box bg-primary/30"><svg class="h-5 w-5 fill-none stroke-deep" stroke-width="1.6"><use href="#i-cash"/></svg></span><h3 class="font-serif text-lg text-deep">Funding</h3><p class="mt-2 text-xs leading-relaxed">Financial barriers can limit access to education, training, resources, examinations and professional development.</p></article>
+      <article data-reveal style="--d:100ms" class="card"><span class="icon-box bg-secondary/15"><svg class="h-5 w-5 fill-none stroke-secondary" stroke-width="1.6"><use href="#i-bulb"/></svg></span><h3 class="font-serif text-lg text-deep">Skills</h3><p class="mt-2 text-xs leading-relaxed">Nurses need opportunities to develop practical, professional, leadership and digital skills beyond traditional classroom learning.</p></article>
+      <article data-reveal style="--d:200ms" class="card"><span class="icon-box bg-primary/30"><svg class="h-5 w-5 fill-none stroke-deep" stroke-width="1.6"><use href="#i-beaker"/></svg></span><h3 class="font-serif text-lg text-deep">Research</h3><p class="mt-2 text-xs leading-relaxed">There is a need to strengthen nurses' access to research training, mentorship and opportunities to contribute to evidence-based healthcare.</p></article>
+      <article data-reveal class="card"><span class="icon-box bg-cream"><svg class="h-5 w-5 fill-none stroke-deep" stroke-width="1.6"><use href="#i-cap"/></svg></span><h3 class="font-serif text-lg text-deep">Training &amp; Education</h3><p class="mt-2 text-xs leading-relaxed">Continuous learning and professional development are essential to helping nurses remain prepared for evolving healthcare needs.</p></article>
+      <article data-reveal style="--d:100ms" class="card"><span class="icon-box bg-secondary/15"><svg class="h-5 w-5 fill-none stroke-secondary" stroke-width="1.6"><use href="#i-smile"/></svg></span><h3 class="font-serif text-lg text-deep">Confidence</h3><p class="mt-2 text-xs leading-relaxed">Nurses need mentorship, encouragement and professional exposure that help them develop confidence and recognize their potential.</p></article>
+      <article data-reveal style="--d:200ms" class="card"><span class="icon-box bg-primary/30"><svg class="h-5 w-5 fill-none stroke-deep" stroke-width="1.6"><use href="#i-star"/></svg></span><h3 class="font-serif text-lg text-deep">Opportunities</h3><p class="mt-2 text-xs leading-relaxed">Access to mentorship, networking, internships, scholarships, training and professional opportunities can significantly influence career development.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ACTION PLAN -->
+<section class="py-16 lg:py-24">
+  <div class="mx-auto max-w-6xl px-5">
+    <div data-reveal class="text-center"><p class="eyebrow">Our Action Plan</p><h2 class="h2 mt-3">How We Empower Nurses</h2></div>
+    <div class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <article data-reveal class="card !border-0 !bg-cream"><p class="text-[11px] font-bold tracking-widest text-deep">01</p><h3 class="mt-3 font-serif text-lg text-deep">Financial Assistance</h3><p class="mt-2 text-xs leading-relaxed">Supporting nursing students and early-career nurses who face financial barriers to education and professional development.</p></article>
+      <article data-reveal style="--d:100ms" class="card !border-0 !bg-cream"><p class="text-[11px] font-bold tracking-widest text-deep">02</p><h3 class="mt-3 font-serif text-lg text-deep">Career Development</h3><p class="mt-2 text-xs leading-relaxed">Providing resources and opportunities that help nurses make informed decisions about their professional journeys.</p></article>
+      <article data-reveal style="--d:200ms" class="card !border-0 !bg-cream"><p class="text-[11px] font-bold tracking-widest text-deep">03</p><h3 class="mt-3 font-serif text-lg text-deep">Mentorship</h3><p class="mt-2 text-xs leading-relaxed">Connecting emerging nurses with guidance, encouragement and professional perspectives.</p></article>
+      <article data-reveal class="card !border-0 !bg-cream"><p class="text-[11px] font-bold tracking-widest text-deep">04</p><h3 class="mt-3 font-serif text-lg text-deep">Education &amp; Training</h3><p class="mt-2 text-xs leading-relaxed">Supporting access to relevant learning, workshops, courses and skills-development opportunities.</p></article>
+      <article data-reveal style="--d:100ms" class="card !border-0 !bg-cream"><p class="text-[11px] font-bold tracking-widest text-deep">05</p><h3 class="mt-3 font-serif text-lg text-deep">Research Development</h3><p class="mt-2 text-xs leading-relaxed">Encouraging nurses to develop research skills and participate in evidence-based healthcare initiatives.</p></article>
+      <article data-reveal style="--d:200ms" class="card !border-0 !bg-cream"><p class="text-[11px] font-bold tracking-widest text-deep">06</p><h3 class="mt-3 font-serif text-lg text-deep">Professional Opportunities</h3><p class="mt-2 text-xs leading-relaxed">Creating pathways to networking, collaboration, exposure and opportunities that support career growth.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- IMPACT -->
+<section class="bg-cream/60 py-16 lg:py-24">
+  <div class="mx-auto grid max-w-6xl items-center gap-12 px-5 lg:grid-cols-[2fr_3fr]">
+    <figure data-reveal class="relative mx-auto mb-10 w-full max-w-sm lg:mx-0 lg:mb-0">
+      <div class="aspect-[4/5] overflow-hidden rounded-2xl bg-gradient-to-b from-primary/50 to-deep/70 shadow-xl">
+        <!-- IMPACT IMAGE: smiling male nurse holding a book -->
+         <img src="images/impact.png">
+      </div>
+      <figcaption class="absolute -bottom-6 left-3 right-3 rounded-xl bg-white p-3 text-xs shadow-lg"><span class="block text-[10px] font-bold uppercase tracking-wider text-deep">Healthcare Excellence</span>Empowered nurses shape stronger hospitals and patient outcomes.</figcaption>
+    </figure>
+    <div>
+      <div data-reveal><p class="eyebrow">Intended Impact</p><h2 class="h2 mt-3">Building a Stronger Future for Nursing</h2>
+      <p class="mt-3 text-sm">Through strategic, dedicated initiatives, TOFN aims to deliver concrete improvements across the profession:</p></div>
+      <ul class="mt-6 space-y-3 text-xs font-medium text-deep">
+        <li data-reveal class="impact flex items-center gap-3 rounded-lg border border-deep/5 bg-white p-4 shadow-sm transition hover:translate-x-1 hover:shadow-md"><span class="grid h-5 w-5 shrink-0 place-items-center rounded-full bg-primary/30"><svg class="h-3 w-3 fill-none stroke-deep" stroke-width="3"><use href="#i-check"/></svg></span>More financially supported nursing students</li>
+        <li data-reveal style="--d:60ms" class="flex items-center gap-3 rounded-lg border border-deep/5 bg-white p-4 shadow-sm transition hover:translate-x-1 hover:shadow-md"><span class="grid h-5 w-5 shrink-0 place-items-center rounded-full bg-primary/30"><svg class="h-3 w-3 fill-none stroke-deep" stroke-width="3"><use href="#i-check"/></svg></span>Better access to professional development</li>
+        <li data-reveal style="--d:120ms" class="flex items-center gap-3 rounded-lg border border-deep/5 bg-white p-4 shadow-sm transition hover:translate-x-1 hover:shadow-md"><span class="grid h-5 w-5 shrink-0 place-items-center rounded-full bg-primary/30"><svg class="h-3 w-3 fill-none stroke-deep" stroke-width="3"><use href="#i-check"/></svg></span>Increased research participation</li>
+        <li data-reveal style="--d:180ms" class="flex items-center gap-3 rounded-lg border border-deep/5 bg-white p-4 shadow-sm transition hover:translate-x-1 hover:shadow-md"><span class="grid h-5 w-5 shrink-0 place-items-center rounded-full bg-primary/30"><svg class="h-3 w-3 fill-none stroke-deep" stroke-width="3"><use href="#i-check"/></svg></span>Stronger practical and professional skills</li>
+        <li data-reveal style="--d:240ms" class="flex items-center gap-3 rounded-lg border border-deep/5 bg-white p-4 shadow-sm transition hover:translate-x-1 hover:shadow-md"><span class="grid h-5 w-5 shrink-0 place-items-center rounded-full bg-primary/30"><svg class="h-3 w-3 fill-none stroke-deep" stroke-width="3"><use href="#i-check"/></svg></span>Greater confidence among emerging nurses</li>
+        <li data-reveal style="--d:300ms" class="flex items-center gap-3 rounded-lg border border-deep/5 bg-white p-4 shadow-sm transition hover:translate-x-1 hover:shadow-md"><span class="grid h-5 w-5 shrink-0 place-items-center rounded-full bg-primary/30"><svg class="h-3 w-3 fill-none stroke-deep" stroke-width="3"><use href="#i-check"/></svg></span>Increased access to mentorship and opportunities</li>
+        <li data-reveal style="--d:360ms" class="flex items-center gap-3 rounded-lg border border-deep/5 bg-white p-4 shadow-sm transition hover:translate-x-1 hover:shadow-md"><span class="grid h-5 w-5 shrink-0 place-items-center rounded-full bg-primary/30"><svg class="h-3 w-3 fill-none stroke-deep" stroke-width="3"><use href="#i-check"/></svg></span>Nurses better prepared to contribute to healthcare innovation</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="px-5 py-16 lg:py-24">
+  <div data-reveal class="relative mx-auto max-w-4xl overflow-hidden rounded-3xl bg-deep px-6 py-14 text-center text-white shadow-2xl md:px-12">
+    <div class="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full bg-primary/20 blur-3xl"></div>
+    <p class="relative text-[11px] font-semibold uppercase tracking-widest text-primary">Partner with TOFN</p>
+    <h2 class="relative mx-auto mt-4 max-w-2xl font-serif text-2xl sm:text-3xl md:text-4xl">Your support can help a nurse access the resources, knowledge and opportunities they need to move forward.</h2>
+    <div class="relative mt-8 flex flex-col items-stretch justify-center gap-3 min-[420px]:flex-row">
+      <a href="support.html" class="btn-primary">Support TOFN via Paystack</a>
+      <a href="get-involved.html" class="btn bg-white/10 text-white hover:bg-white hover:text-deep">Become a Volunteer</a>
+    </div>
+    <p class="relative mt-8 text-[11px] text-white/60">Registered Non-Profit • Transparent &amp; Direct Impact</p>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="bg-cream">
+  <div class="mx-auto grid max-w-6xl gap-10 px-5 py-14 md:grid-cols-[2fr_1fr_1.3fr]">
+    <div>
+      <!-- LOGO INJECTED HERE -->
+      <a href="index.html" class="font-serif text-xl font-semibold text-deep">TOFN</a>
+      <p class="mt-4 font-serif text-sm italic text-deep">"A stronger future for nursing starts with empowered nurses."</p>
+      <p class="mt-4 max-w-xs text-xs leading-relaxed">The Timileyin Olaniyan Foundation for Nurses (TOFN) is dedicated to equipping nursing students and early-career nurses in Nigeria with resources, skills, and opportunities.</p>
+    </div>
+    <div>
+      <h3 class="font-serif text-deep">Quick Links</h3>
+      <ul class="mt-4 flex flex-col gap-2.5">
+        <li><a href="index.html" class="foot-link">Home</a></li>
+        <li><a href="about.html" class="foot-link">About Us</a></li>
+        <li><a href="what-we-do.html" class="foot-link">What We Do</a></li>
+        <li><a href="get-involved.html" class="foot-link">Get Involved</a></li>
+        <li><a href="support.html" class="foot-link">Support Us</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="font-serif text-deep">Contact</h3>
+      <ul class="mt-4 space-y-3 text-xs">
+        <li class="flex gap-2"><svg class="mt-0.5 h-4 w-4 shrink-0 fill-none stroke-deep" stroke-width="1.6"><use href="#i-pin"/></svg>12, Ilogbo Close, Ikeja, Lagos, Nigeria</li>
+        <li><a href="tel:+2347083279438" class="flex gap-2 transition hover:text-deep"><svg class="h-4 w-4 shrink-0 fill-none stroke-deep" stroke-width="1.6"><use href="#i-phone"/></svg>+234 708 327 9438</a></li>
+        <li><a href="mailto:contact@tofn.org" class="flex gap-2 transition hover:text-deep"><svg class="h-4 w-4 shrink-0 fill-none stroke-deep" stroke-width="1.6"><use href="#i-mail"/></svg>contact@tofn.org</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-deep/10">
+    <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-2 px-5 py-5 text-[11px] sm:flex-row">
+      <p>&copy; <span id="year">2025</span> Timileyin Olaniyan Foundation for Nurses (TOFN). All rights reserved.</p>
+      <p class="flex gap-5"><a href="privacy.html" class="transition hover:text-deep">Privacy Policy</a><a href="terms.html" class="transition hover:text-deep">Terms of Service</a></p>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>
